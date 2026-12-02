@@ -1,6 +1,6 @@
 # Research keyword frequencies - extracted from PubMed titles, abstracts and keywords
 # Auto-updated monthly via GitHub Actions (scripts/update_tagcloud.py)
-# Last updated: 2026-11-03
+# Last updated: 2026-12-02
 
 - word: fetal
   weight: 95
@@ -36,21 +36,21 @@
   weight: 20
 - word: deceleration
   weight: 20
+- word: clinical
+  weight: 20
 - word: inflammatory
   weight: 20
 - word: inflammation
   weight: 20
 - word: labor
   weight: 20
-- word: clinical
+- word: pregnancy
   weight: 20
 - word: nerve
   weight: 20
-- word: pregnancy
+- word: health
   weight: 20
 - word: complexity
-  weight: 20
-- word: health
   weight: 20
 - word: ovine
   weight: 20
@@ -62,17 +62,17 @@
   weight: 20
 - word: blood
   weight: 20
+- word: biomarker
+  weight: 20
 - word: umbilical
   weight: 20
 - word: cord
   weight: 20
 - word: occlusion
   weight: 20
-- word: biomarker
+- word: cell
   weight: 20
 - word: chronic
-  weight: 20
-- word: cell
   weight: 20
 - word: ucos
   weight: 20
@@ -94,9 +94,13 @@
   weight: 20
 - word: rmssd
   weight: 20
-- word: vagal
+- word: depression
   weight: 20
 - word: pregnant
+  weight: 20
+- word: vagal
+  weight: 20
+- word: cohort
   weight: 20
 - word: autonomic
   weight: 20
@@ -106,25 +110,23 @@
   weight: 20
 - word: sleep
   weight: 20
+- word: prenatal
+  weight: 20
 - word: communication
   weight: 20
 - word: instrumented
   weight: 20
-- word: prenatal
-  weight: 20
 - word: risk
-  weight: 20
-- word: cohort
   weight: 20
 - word: neuroinflammation
   weight: 20
 - word: nachr
   weight: 20
+- word: gestation
+  weight: 20
 - word: physiological
   weight: 20
 - word: electrocardiogram
-  weight: 20
-- word: gestation
   weight: 20
 - word: flow
   weight: 20
@@ -133,6 +135,10 @@
 - word: treatment
   weight: 20
 - word: injury
+  weight: 20
+- word: recording
+  weight: 20
+- word: learning
   weight: 20
 - word: intervention
   weight: 20
@@ -146,13 +152,7 @@
   weight: 20
 - word: fecg
   weight: 20
-- word: recording
-  weight: 20
-- word: learning
-  weight: 20
 - word: stimulation
-  weight: 20
-- word: depression
   weight: 20
 - word: women
   weight: 20
