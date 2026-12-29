@@ -23,6 +23,7 @@ Because the simulation is built from first principles rather than fitted to data
 
 - Website: [fetaltwin.org](https://fetaltwin.org/)
 - Code: [github.com/martinfrasch/fetaltwin](https://github.com/martinfrasch/fetaltwin) (PolyForm Noncommercial License 1.0.0)
+- Preprint: [Fetal Twin: a mechanistic computational model of fetal physiology for heart-rate-variability biomarker research](https://doi.org/10.64898/2026.07.14.738362), bioRxiv, 2026
 
 ## Key Publication
 
