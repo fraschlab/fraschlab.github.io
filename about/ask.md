@@ -19,5 +19,3 @@ Please reach out to Dr. Martin G. Frasch:
 - **GitHub:** [github.com/martinfrasch](https://github.com/martinfrasch)
 - **LinkedIn:** [linkedin.com/in/mfrasch](https://www.linkedin.com/in/mfrasch/)
 - **ResearchGate:** [researchgate.net/profile/Martin_Frasch](https://www.researchgate.net/profile/Martin_Frasch)
-
-We welcome inquiries from prospective students, postdocs, and potential collaborators at all career stages.
