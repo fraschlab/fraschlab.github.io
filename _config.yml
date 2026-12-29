@@ -30,6 +30,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - LICENSE
+  - scripts
 
 # Google Analytics
 google_analytics: UA-158958853-1

@@ -2,52 +2,54 @@
 layout: default
 title: Frasch Lab
 hero: true
-hero_title: Frasch Lab
-hero_subtitle: Converting the medical data deluge into representations of physiological phenotypes carrying individualized predictive potential
+hero_title: The health of mothers, fathers, and infants sets the stage for a lifetime of well-being.
+hero_subtitle: The Frasch Lab studies the brain’s responses to asphyxia, inflammation/infection, and stress during the perinatal period.
 ---
 
-<div class="card-grid">
-
-<div class="card">
-<h3><a href="{{ '/research/brain/stress/' | relative_url }}">Prenatal Stress</a></h3>
-<p>How chronic maternal stress during pregnancy affects fetal and neonatal neurodevelopment, and early detection strategies.</p>
+<section class="home-research">
+<h2>What we study</h2>
+<div class="home-themes">
+{% assign research = site.data.navigation.main | where: "url", "/research/" | first %}
+{% for group in research.groups %}
+<div>
+<h3>{{ group.title }}</h3>
+<p>{{ group.desc }}</p>
+<ul>
+{% for link in group.items %}<li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+{% endfor %}</ul>
 </div>
-
-<div class="card">
-<h3><a href="{{ '/research/brain/neuroinflammation/' | relative_url }}">Neuroinflammation</a></h3>
-<p>Fetal brain inflammation mechanisms, the cholinergic anti-inflammatory pathway, and microglial responses.</p>
+{% endfor %}
 </div>
+</section>
 
-<div class="card">
-<h3><a href="{{ '/research/brain/ischemia/' | relative_url }}">Brain Ischemia</a></h3>
-<p>Early and reliable detection of fetal brain injury using heart rate variability as a non-invasive biomarker.</p>
-</div>
-
-<div class="card">
-<h3><a href="{{ '/research/biosensors/ecg/' | relative_url }}">ECG Biosensors</a></h3>
-<p>Non-invasive fetal ECG monitoring to identify fetuses developing acidemia using HRV analysis.</p>
-</div>
-
-<div class="card">
-<h3><a href="{{ '/research/biosensors/eeg/' | relative_url }}">EEG Monitoring</a></h3>
-<p>Fetal EEG during labor to predict severe acidemia and prevent brain injury through early intervention.</p>
-</div>
-
-<div class="card">
-<h3><a href="{{ '/research/in-silico/' | relative_url }}">In Silico Models</a></h3>
-<p>Computational simulation of labor physiology and fetal cardiovascular responses.</p>
-</div>
-
-</div>
+<div class="home-about">
+<section markdown="1">
 
 ## Our Mission
 
-The health of mothers, fathers, and infants sets the stage for a lifetime of well-being. Neglecting this critical window has profound, multi-generational impacts on families and economies. We believe that investing in [early-life health](/research/early-life-roi/) brings the [highest ROI in healthcare](/research/impact/), which is why the Frasch Lab is dedicated to pioneering solutions through prevention and early detection.
+Neglecting the perinatal window has profound, multi-generational impacts on families and economies. We believe that investing in [early-life health](/research/early-life-roi/) brings the [highest ROI in healthcare](/research/impact/), which is why the Frasch Lab is dedicated to pioneering solutions through prevention and early detection.
+
+</section>
+<section markdown="1">
 
 ## About the Lab
 
-The Frasch Lab studies the brain's responses to asphyxia, inflammation/infection, and stress during the perinatal period. We apply machine learning and AI frameworks to convert medical data into physiological phenotypes with individualized predictive potential.
+We apply machine learning and AI frameworks to convert medical data into physiological phenotypes with individualized predictive potential.
 
 Our work emphasizes non-invasive monitoring technologies (ECG, EEG) to identify at-risk babies, and preclinical research examining how prenatal harmful events shape [brain development](/research/brain-health/)&mdash;particularly regarding glial biology, microglia, and astrocytes relevant to neuroinflammatory and neurodegenerative diseases.
 
-[Learn more about us &rarr;]({{ '/about/' | relative_url }})
+</section>
+</div>
+
+<section class="home-pi">
+<div>
+<h2>Dr. Martin G. Frasch, MD, PhD</h2>
+<p>Principal Investigator</p>
+</div>
+<ul>
+<li><a href="{{ '/about/' | relative_url }}">Bio and team</a></li>
+<li><a href="https://scholar.google.ca/citations?user=3lacmuYAAAAJ&hl=en">Publications on Google Scholar</a></li>
+<li><a href="https://github.com/martinfrasch">Code on GitHub</a></li>
+<li><a href="{{ '/about/ask/' | relative_url }}">Contact</a></li>
+</ul>
+</section>
