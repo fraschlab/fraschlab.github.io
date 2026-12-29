@@ -43,7 +43,7 @@ title: "News"
 <div class="news-item">
 <h3>Oxford University Talk</h3>
 <span class="news-date">March 2023</span>
-<p>Lab members delivered a <a href="https://talks.ox.ac.uk/talks/persons/id/7abd47e0-c7cc-4fe1-b046-3eeab4446edd">talk at Oxford University</a> on machine learning applications.</p>
+<p>Lab members delivered a <a href="https://web.archive.org/web/20241202141807/https://talks.ox.ac.uk/talks/persons/id/7abd47e0-c7cc-4fe1-b046-3eeab4446edd">talk at Oxford University</a> on machine learning applications.</p>
 </div>
 
 ---

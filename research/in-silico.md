@@ -23,7 +23,6 @@ Because the simulation is built from first principles rather than fitted to data
 
 - Website: [fetaltwin.org](https://fetaltwin.org/)
 - Code: [github.com/martinfrasch/fetaltwin](https://github.com/martinfrasch/fetaltwin) (PolyForm Noncommercial License 1.0.0)
-- Archive: [doi: 10.5281/zenodo.21158927](https://doi.org/10.5281/zenodo.21158927)
 
 ## Key Publication
 

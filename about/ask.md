@@ -11,7 +11,7 @@ title: Contact
 
 ## Get in Touch
 
-Interested in our research? Want to collaborate or join the lab?
+Interested in our research? Want to collaborate?
 
 Please reach out to Dr. Martin G. Frasch:
 

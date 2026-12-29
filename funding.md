@@ -19,10 +19,10 @@ Our research is made possible by the generous support of the following agencies 
 - **[Canadian Institutes of Health Research (CIHR)](https://cihr-irsc.gc.ca/)**
 - **[Fonds de recherche du Qu&eacute;bec -- Sant&eacute; (FRQS)](https://frq.gouv.qc.ca/en/health/)**
 - **[NeuroDevNet](https://www.neurodevnet.ca/)** -- Networks of Centres of Excellence
-- **[Molly Towell Perinatal Research Foundation](https://www.mollytowellfoundation.org/)**
+- **Molly Towell Perinatal Research Foundation**
 - **[CHU Sainte-Justine Research Center](https://research.chusj.org/)** -- Mother and Child University Hospital Center
 - **[Universit&eacute; de Montr&eacute;al](https://www.umontreal.ca/)**
-- **[R&eacute;seau Qu&eacute;b&eacute;cois en Reproduction (RQR)](https://www.rqr.ulaval.ca/)**
+- **[R&eacute;seau Qu&eacute;b&eacute;cois en Reproduction (RQR)](https://rqr-repro.org/)**
 
 ---
 

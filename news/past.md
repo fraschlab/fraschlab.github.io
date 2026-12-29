@@ -74,9 +74,9 @@ title: "Past News"
 <span class="news-date">2019&ndash;2020</span>
 <p>Lab research was covered in multiple outlets:</p>
 <ul>
-<li><a href="http://www.dailyuw.com/science/article_f9871f68-5dc6-11ea-83c6-5fd3d0bbdce1.html">The Daily UW</a></li>
-<li><a href="https://www.eurekalert.org/pub_releases/2019-12/tps-ris120319.php">EurekaAlert</a></li>
-<li><a href="https://www.comotion.uw.edu/improving-fetal-health-monitoring-to-prevent-brain-injuries-and-reduce-c-sections/">CoMotion (UW Innovation)</a></li>
+<li><a href="https://web.archive.org/web/20200324002518/http://www.dailyuw.com/science/article_f9871f68-5dc6-11ea-83c6-5fd3d0bbdce1.html">The Daily UW</a></li>
+<li><a href="https://web.archive.org/web/20200808005607/https://eurekalert.org/pub_releases/2019-12/tps-ris120319.php">EurekaAlert</a></li>
+<li>CoMotion (UW Innovation)</li>
 </ul>
 </div>
 
@@ -89,5 +89,5 @@ title: "Past News"
 <div class="news-item">
 <h3>Vanguard Award</h3>
 <span class="news-date">2016</span>
-<p>Recipient of the <a href="http://vanguard.worldiscoveries.com/2016-awards/">Vanguard Award</a> for innovation and impact.</p>
+<p>Recipient of the <a href="https://web.archive.org/web/20211126225619/https://vanguard.worldiscoveries.com/2016-awards/">Vanguard Award</a> for innovation and impact.</p>
 </div>
