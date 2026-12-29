@@ -28,5 +28,5 @@ The explorer contains no participant-level data. Predictions are grouped so that
 
 - [Interactive explorer](https://martinfrasch.github.io/postpartum-readmission-economics/)
 - [Archived on Zenodo (doi:10.5281/zenodo.23749950)](https://doi.org/10.5281/zenodo.23749950)
-- [Preprint on medRxiv (doi:10.1101/2025.12.16.25342440)](https://doi.org/10.1101/2025.12.16.25342440)
+- [Preprint on medRxiv (doi:10.64898/2025.12.16.25342440)](https://doi.org/10.64898/2025.12.16.25342440)
 - [Analysis code on GitHub](https://github.com/martinfrasch/numom2b-postpartum-risk-prediction-health-economics)

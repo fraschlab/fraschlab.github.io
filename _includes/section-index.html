@@ -1,0 +1,17 @@
+{% assign entry = site.data.navigation.main | where: "url", page.url | first %}
+{% for group in entry.groups %}
+<section class="theme">
+  <div class="theme-intro">
+    <h2>{{ group.title }}</h2>
+    {% if group.desc %}<p>{{ group.desc }}</p>{% endif %}
+  </div>
+  <ul class="theme-list">
+    {% for link in group.items %}
+    <li>
+      <h3><a href="{{ link.url | relative_url }}">{{ link.title }}</a></h3>
+      <p>{{ link.desc }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

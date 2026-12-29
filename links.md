@@ -7,8 +7,8 @@ title: "Links"
 
 - [CHDD (IHDD Research Affiliates)](https://ihdd.org/research/ihdd-research-affiliates/)
 - [CHU Ste-Justine Research Centre](https://research.chusj.org/en/Axes-de-recherche)
-- [Dept. of Obstetrics, Universit&eacute; de Montr&eacute;al](http://www.deptobsgyn.umontreal.ca/)
-- [CRRA (Animal Reproduction Research Centre)](http://www.medvet.umontreal.ca/CRRA)
+- [Dept. of Obstetrics, Universit&eacute; de Montr&eacute;al](https://deptobsgyn.umontreal.ca/)
+- [CRRA (Animal Reproduction Research Centre)](https://web.archive.org/web/20180516200032/http://www.medvet.umontreal.ca:80/CRRA/)
 - [Dept. of Neurosciences, UdeM](http://neurosciences.umontreal.ca/)
 - [Lawson Health Research Institute](https://www.lawsonresearch.ca/)
 - [The Spatial Web Foundation](https://spatialwebfoundation.org/)
@@ -47,12 +47,12 @@ title: "Links"
 
 - [Cytoscape](https://cytoscape.org/) &mdash; Network visualization
 - [Antibody Search (Linscott's)](https://www.linscottsdirectory.com/)
-- [BD Spectrum Viewer](http://www.bdbiosciences.com/us/s/spectrumviewer)
-- [Andrew Janowczyk's Pathology Tools](http://www.andrewjanowczyk.com/open-source-tools/)
+- [BD Spectrum Viewer](https://www.bdbiosciences.com/en-us/resources/bd-spectrum-viewer)
+- [Andrew Janowczyk's Pathology Tools](https://web.archive.org/web/20260815040151/https://andrewjanowczyk.com/open-source-tools/)
 
 ### Physiological Signal Databases
 
-- [Fetal ECG Database (fecgsyn)](http://www.fecgsyn.com/)
+- [Fetal ECG Database (fecgsyn)](https://physionet.org/content/fecgsyndb/1.0.0/)
 - [PhysioZoo](https://physiozoo.com/) &mdash; HRV analysis platform
 - [HRV Measures Review](https://biomedical-engineering-online.biomedcentral.com/articles/10.1186/1475-925X-10-90)
 
@@ -67,7 +67,7 @@ title: "Links"
 
 - [Sample Size Calculator](https://samplen.shinyapps.io/SampleN/)
 - [Bayesian Calculator](http://psych.fullerton.edu/mbirnbaum/bayes/BayesCalc.htm)
-- [NIH Paylines](https://www.einstein.yu.edu/administration/grant-support/nih-paylines.aspx)
+- [NIH Paylines](https://web.archive.org/web/20201111214614/https://www.einstein.yu.edu/administration/grant-support/nih-paylines.aspx)
 
 ---
 
@@ -75,7 +75,7 @@ title: "Links"
 
 ### Data Visualization
 
-- [Plot.ly](https://plot.ly/create/?fid=mahiouta:1066#/)
+- [Plot.ly](https://plotly.com/)
 - [DataWrapper](https://www.datawrapper.de/charts/)
 - [Colormind](http://colormind.io/) &mdash; AI color palette generator
 - [Word Cloud (Jason Davies)](https://www.jasondavies.com/wordcloud/)
@@ -88,7 +88,7 @@ title: "Links"
 - [MLBox](https://github.com/AxeldeRomblay/MLBox) &mdash; AutoML framework
 - [Awesome MLOps](https://github.com/kelvins/awesome-mlops) &mdash; Curated MLOps resources
 - [Exploratory](https://exploratory.io/download) &mdash; Visual data analysis
-- [DataIKU](https://www.dataiku.com/dss/editions/) &mdash; Data science platform
+- [DataIKU](https://www.dataiku.com/) &mdash; Data science platform
 - [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/getting_started/overview.html)
 - [NAS Energy Estimator (MIT)](https://energyestimation.mit.edu/)
 - [Activation Atlas (Distill)](https://distill.pub/2019/activation-atlas/index.html) &mdash; Neural network visualization
@@ -118,5 +118,5 @@ title: "Links"
 ## Lectures & Talks
 
 - [Cardiology Grand Round Lectures (YouTube)](https://www.youtube.com/channel/UCBXa-KJRl3xuTeVD97dGEwA)
-- [IEEE BHI Lectures](https://www.embs.org/bhi/fall-2021-lectures/)
+- [IEEE BHI Lectures](https://web.archive.org/web/20220121083924/https://www.embs.org/bhi/fall-2021-lectures/)
 - [Martin Frasch GitHub Stars](https://github.com/martinfrasch?tab=stars) &mdash; Curated repositories

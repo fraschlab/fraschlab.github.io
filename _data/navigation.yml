@@ -1,70 +1,105 @@
+# One source for the top menu, the side menu, and the Research, Resources and home page lists.
+# desc on a group or item is the text shown in those lists.
 main:
-  - title: Home
-    url: /
-  - title: About
-    url: /about/
-    children:
-      - title: Past Trainees
-        url: /about/trainees/
-      - title: Contact
-        url: /about/ask/
   - title: Research
     url: /research/
-    children:
-      - group: Brain Research
+    overview: Research overview
+    groups:
+      - title: Perinatal brain
+        desc: How stress, inflammation, and lack of oxygen before and during birth affect the developing brain.
         items:
           - title: Prenatal Stress
             url: /research/brain/stress/
+            desc: Investigating how chronic maternal stress affects brain development in utero. Stressed fetuses entrain their heartbeat to the maternal heartbeat, but non-stressed fetuses do not.
           - title: Neuroinflammation
             url: /research/brain/neuroinflammation/
+            desc: The cholinergic anti-inflammatory pathway, microglial inflammation models, and the brain-gut connection in utero.
           - title: Brain Ischemia
             url: /research/brain/ischemia/
-      - group: Biosensors
+            desc: Early and reliable detection of fetal brain injury remains an unsolved challenge. We develop HRV-based approaches to solve it.
+          - title: Brain Health
+            url: /research/brain-health/
+            desc: Broader brain health outcomes and their developmental origins.
+      - title: Monitoring and neuromodulation
+        desc: Reading heart and brain signals to spot risk early, and stimulating the vagus nerve to dampen inflammation.
         items:
           - title: ECG
             url: /research/biosensors/ecg/
+            desc: Non-invasive fetal ECG monitoring using FDA-approved transabdominal monitors and multidimensional HRV analyses.
           - title: EEG
             url: /research/biosensors/eeg/
+            desc: Fetal EEG monitoring during labor to predict severe acidemia and prevent brain injury.
           - title: Nerve Stimulation
             url: /research/biosensors/nerve-stimulation/
-      - group: minAction.net
+            desc: Vagus nerve stimulation to combat sepsis.
+      - title: Models and theory
+        desc: Simulating the fetus during labor, and searching for principles that hold across all scales of physiology.
         items:
-          - title: minAction.net
-            url: /research/minaction/
-      - group: Additional Research
-        items:
-          - title: Early Life ROI
-            url: /research/early-life-roi/
-          - title: Brain Health
-            url: /research/brain-health/
-          - title: S Index
-            url: /research/s-index/
           - title: In Silico
             url: /research/in-silico/
-          - title: "Data Sets & Protocols"
-            url: /research/data-sets/
-          - title: Preprints
-            url: /research/preprints/
-          - title: ResearchTwin
-            url: /research/researchtwin/
-          - title: When Does the Model Pay?
-            url: /research/postpartum-readmission-economics/
-      - group: Overview
+            desc: Computational simulation of labor physiology and fetal cardiovascular responses.
+          - title: minAction.net
+            url: /research/minaction/
+            desc: A search for vertically organizing principles in physiology — moving from studying causality within specific scales to finding principles that are invariant across all scales, inspired by the Principle of Least Action in physics.
+      - title: Health economics
+        desc: What early-life health is worth to families and society, and when a prediction model pays for itself.
         items:
           - title: Impact
             url: /research/impact/
+            desc: How neglecting maternal health programs a lifetime of risk for both parent and child, and what it costs.
+          - title: Early Life ROI
+            url: /research/early-life-roi/
+            desc: Return on investment analysis for early life interventions in perinatal health.
+          - title: When Does the Model Pay?
+            url: /research/postpartum-readmission-economics/
+            desc: Interactive explorer of when a postpartum readmission risk model pays for itself, nationally and state by state at Medicaid prices.
+  - title: Resources
+    url: /resources/
+    overview: All resources
+    groups:
+      - title: Data and publications
+        items:
+          - title: "Data Sets & Protocols"
+            url: /research/data-sets/
+            desc: Open data sets produced by the lab for the research community.
+          - title: Preprints
+            url: /research/preprints/
+            desc: Protocols and preprints across multiple open-access repositories.
+      - title: Tools
+        items:
+          - title: ResearchTwin
+            url: /research/researchtwin/
+            desc: Transforms publications, code, and datasets into a live knowledge graph with the S-Index — an open metric for research quality and impact.
+          - title: S Index
+            url: /research/s-index/
+            desc: A research metric tool for evaluating scientific impact.
+      - title: Explore
+        items:
           - title: Tag Cloud
             url: /research/tag-cloud/
+            desc: Research keywords from our publications, weighted by frequency and updated monthly.
+          - title: Links
+            url: /links/
+            desc: Affiliated institutions, research databases and atlases, and other useful sites.
   - title: News
     url: /news/
-    children:
-      - title: Past News
-        url: /news/past/
-  - title: Funding
-    url: /funding/
-  - title: Networks
-    url: /networks/
-  - title: Links
-    url: /links/
-  - title: Blog
-    url: /blog/
+    overview: News
+    groups:
+      - items:
+          - title: Past News
+            url: /news/past/
+          - title: Blog
+            url: /blog/
+  - title: About
+    url: /about/
+    overview: Team
+    groups:
+      - items:
+          - title: Past Trainees
+            url: /about/trainees/
+          - title: Funding
+            url: /funding/
+          - title: Networks
+            url: /networks/
+          - title: Contact
+            url: /about/ask/

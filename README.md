@@ -63,7 +63,7 @@ bundle exec jekyll serve
    title: "Your Page Title"
    ---
    ```
-3. Add the page to `_data/navigation.yml` if it should appear in the nav
+3. Add the page to a group in `_data/navigation.yml`. That one entry (with a one-sentence `desc`) puts it in the top menu, the side menu, and the Research, Resources and home page lists
 4. Commit and push
 
 ## Customization
@@ -71,4 +71,5 @@ bundle exec jekyll serve
 - **Styling:** `assets/css/style.css`
 - **Layout:** `_layouts/default.html`
 - **Navigation:** `_data/navigation.yml`
+- **Home page trace:** `scripts/make_hero_trace.py` (Fetal Twin simulation output)
 - **Site config:** `_config.yml`

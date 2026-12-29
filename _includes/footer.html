@@ -1,8 +1,11 @@
 <footer class="site-footer">
-  <p>&copy; 2010&ndash;{{ 'now' | date: "%Y" }} Frasch Lab. All Rights Reserved.</p>
-  <p>
-    <a href="https://scholar.google.ca/citations?user=3lacmuYAAAAJ&hl=en">Google Scholar</a> &middot;
-    <a href="https://github.com/martinfrasch">GitHub</a> &middot;
-    <a href="http://orcid.org/0000-0003-3159-6321">ORCID</a>
-  </p>
+  <div class="footer-inner">
+    <p>&copy; 2010&ndash;{{ 'now' | date: "%Y" }} Frasch Lab. All Rights Reserved.</p>
+    <ul>
+      <li><a href="https://scholar.google.ca/citations?user=3lacmuYAAAAJ&hl=en">Google Scholar</a></li>
+      <li><a href="https://github.com/martinfrasch">GitHub</a></li>
+      <li><a href="http://orcid.org/0000-0003-3159-6321">ORCID</a></li>
+      <li><a href="{{ '/about/ask/' | relative_url }}">Contact</a></li>
+    </ul>
+  </div>
 </footer>

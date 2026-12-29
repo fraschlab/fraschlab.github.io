@@ -8,7 +8,8 @@ A visualization of research keywords from our publications, weighted by frequenc
 <canvas id="tagcloud" width="800" height="500" style="width:100%; max-width:800px; display:block; margin:0 auto;"></canvas>
 
 <script>
-(function() {
+// Canvas text needs the web font loaded first; draw either way.
+document.fonts.load('20px "Atkinson Hyperlegible Next"').finally(function() {
   var words = [
     {% for item in site.data.tagcloud %}
     { text: "{{ item.word }}", weight: {{ item.weight }} }{% unless forloop.last %},{% endunless %}
@@ -40,7 +41,7 @@ A visualization of research keywords from our publications, weighted by frequenc
   for (var i = 0; i < words.length; i++) {
     var w = words[i];
     var size = fontSize(w.weight);
-    ctx.font = (w.weight > 70 ? 'bold ' : '') + size + 'px Inter, sans-serif';
+    ctx.font = (w.weight > 70 ? 'bold ' : '') + size + 'px "Atkinson Hyperlegible Next", sans-serif';
     var tm = ctx.measureText(w.text);
     var tw = tm.width + 6;
     var th = size + 4;
@@ -62,5 +63,5 @@ A visualization of research keywords from our publications, weighted by frequenc
       }
     }
   }
-})();
+});
 </script>

@@ -25,19 +25,19 @@ title: About
 
 <div class="team-member">
 <h3>Marlene Mayer &amp; Clara Becker</h3>
-<p>Doctoral students, co-supervised with <a href="https://www.ias.tum.de/en/active-fellows/antonelli-marta-cristina/">Dr. Marta Antonelli</a> and <a href="http://www.frauenklinik.med.tum.de/inhalt/ag-lobmaier">Dr. Silvia Lobmaier</a></p>
+<p>Doctoral students, co-supervised with <a href="https://www.ias.tum.de/ias/antonelli-marta-cristina">Dr. Marta Antonelli</a> and <a href="https://frauenklinik.mri.tum.de/de/forschung-der-frauenklinik/fetale-programmierung">Dr. Silvia Lobmaier</a></p>
 </div>
 
 <div class="team-member">
 <h3>Mariana Falcao, MD</h3>
-<p>Doctoral student, co-supervised with <a href="http://www.frauenklinik.med.tum.de/inhalt/ag-lobmaier">Dr. Silvia Lobmaier</a></p>
+<p>Doctoral student, co-supervised with <a href="https://frauenklinik.mri.tum.de/de/forschung-der-frauenklinik/fetale-programmierung">Dr. Silvia Lobmaier</a></p>
 </div>
 
 ## Collaborators
 
 The lab works with researchers across multiple institutions:
 
-- **<a href="http://www.frauenklinik.med.tum.de/inhalt/ag-lobmaier">Dr. Silvia Lobmaier</a>, <a href="https://www.ias.tum.de/en/active-fellows/antonelli-marta-cristina/">Dr. Marta Antonelli</a>, <a href="https://scholar.google.com/citations?user=eBglkdAAAAAJ&hl=de">Dr. Reinhard Bauer</a>, <a href="https://www.columbiapsychiatry.org/profile/william-fifer-phd">Dr. William Fifer</a>** &mdash; Clinical specialists
+- **<a href="https://frauenklinik.mri.tum.de/de/forschung-der-frauenklinik/fetale-programmierung">Dr. Silvia Lobmaier</a>, <a href="https://www.ias.tum.de/ias/antonelli-marta-cristina">Dr. Marta Antonelli</a>, <a href="https://scholar.google.com/citations?user=eBglkdAAAAAJ&hl=de">Dr. Reinhard Bauer</a>, <a href="https://www.columbiapsychiatry.org/profile/william-fifer-phd">Dr. William Fifer</a>** &mdash; Clinical specialists
 - **<a href="https://perso.ens-lyon.fr/nicolas.garnier/">Dr. Nicolas Garnier</a>, ENS Lyon** &mdash; Applied physics, information theory
 - **Drs. Andr&eacute; Desrochers, Gilles Fecteau, Patrick Burns** &mdash; Veterinary collaborators
 - **<a href="https://engineering.tamu.edu/electrical/profiles/bjyoon.html">Dr. Byung-Jun Yoon</a>, <a href="https://hautiengwu.wordpress.com/home/">Dr. Hau-tieng Wu</a>** &mdash; Technical / computational
