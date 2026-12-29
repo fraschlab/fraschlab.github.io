@@ -9,6 +9,7 @@ Our preprints and protocols are available across multiple open-access platforms.
 
 - [PhilSci](https://philsci-archive.pitt.edu/view/creators/Frasch=3AMartin_G=2E=3A=3A.html) &mdash; Philosophy of Science Archive
 - [arXiv](https://arxiv.org/a/frasch_m_1.html) &mdash; Physics and multidisciplinary preprints
+- [alphaXiv](https://www.alphaxiv.org/@martin-gerbert-frasch) &mdash; Researcher profile with papers and discussion
 - [HAL](https://hal.science/search/index/?q=*&authIdPerson_i=1598146) &mdash; French national research repository
 - [bioRxiv](https://www.biorxiv.org/search/author1%3AM.G.%2BFrasch%2B) &mdash; Biology preprints
 - [medRxiv](https://www.medrxiv.org/search/martin%252Bgerbert%252Bfrasch) &mdash; Medical and health sciences preprints
